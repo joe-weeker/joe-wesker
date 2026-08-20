@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pribadi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        /* Foto Profil */
+        .foto-profil {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #38bdf8;
+            margin-top: 20px;
+        }
+
+        /* Kotak Informasi */
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #1e1e1e;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 5px;
+        }
+
+        p {
+            color: #ccc;
+            line-height: 1.6;
+        }
+
+        /* Tombol Kontak */
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #38bdf8;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #0284c7;
+            color: #fff;
+        }
+
+        /* Bagian Keahlian */
+        .skills {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .skills li {
+            background-color: #333;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="images/profil.jfif" alt="Foto Profil" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover;">
+
+        <h1>JOE WESKER</h1>
+        <p>Siswa / Web Developer</p>
+        
+        <hr style="border: 1px solid #333; margin: 20px 0;">
+
+        <h3>Tentang Saya</h3>
+        <p>Halo! Saya sedang belajar pemrograman web statis menggunakan HTML dan CSS. Dibuat dengan tampilan yang simpel dan rapi.</p>
+
+        <h3>Keahlian</h3>
+        <ul class="skills">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <h3>Kontak</h3>
+        <a href="isajoealhaqalhaq:email@gmail.com" class="btn">Hubungi Saya</a>
+    </div>
+
+</body>
+</html>
